@@ -1,0 +1,44 @@
+.navstrip-header {
+    background: #083b22;
+    padding: 5px 0;
+    position: relative;
+}
+
+.navstripSwiper {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-weight: 600;
+    text-align: center;
+}
+
+.navstrip-text {
+    text-align: center;
+    width: 100%;
+    font-size: 15px
+}
+
+.navstrip-prev,
+.navstrip-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    padding: 4px 6px;
+    border-radius: 50%;
+    z-index: 10;
+    cursor: pointer;
+}
+
+.navstrip-prev {
+    left: 65%;
+}
+
+.navstrip-next {
+    right: 65%;
+}
+
+.navstrip-prev::after,
+.navstrip-next::after {
+    font-size: 14px;
+}

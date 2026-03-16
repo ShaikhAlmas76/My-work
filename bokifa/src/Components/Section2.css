@@ -1,0 +1,80 @@
+.section2-main {
+    margin: 50px 0;
+}
+
+.section2-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sec2-right button {
+    background-color: transparent;
+    border: 1px solid rgba(0, 0, 0, 0.615);
+    border-radius: 30px;
+    padding: 10px;
+}
+
+.section2-main {
+    padding: 2rem 0;
+}
+
+.book-card {
+    position: relative;
+    padding: 10px;
+    height: 460px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.book-card .sec-2-but-custom {
+    display: none;
+    margin-top: 10px;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.book-card:hover .sec-2-but-custom {
+    display: block;
+
+}
+
+.book-card:hover {
+    background: #f5f5f5;
+}
+
+.book-card img {
+    height: 270px;
+}
+
+.section2-head h1 {
+    font-size: 1.8rem;
+}
+
+.section2-right button {
+    background: #ffcc00;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.sec2-b-text {
+    font-size: 18px;
+}
+
+.sec2-c-text {
+    position: absolute;
+    position: fixed;
+    background-color: #f5f5f5;
+    padding: 3px 8px;
+    border-radius: 30px;
+    bottom: 32%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffcc00;
+}

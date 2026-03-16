@@ -1,0 +1,148 @@
+.subscribe-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px;
+    gap: 30px;
+    flex-wrap: wrap;
+    background: #fff;
+    border-radius: 8px;
+}
+
+.subscribe-left h2 {
+    font-size: 36px;
+    font-weight: 400;
+    margin: 0;
+    font-family: "Georgia", serif;
+}
+
+.subscribe-middle {
+    max-width: 300px;
+}
+
+.subscribe-middle p {
+    font-size: 18px;
+    margin: 0;
+    width: 400px;
+    color: #444;
+}
+
+.subscribe-center {
+    display: flex;
+    align-items: center;
+    background: #f7f7f7;
+    border-radius: 40px;
+    padding: 5px;
+    flex: 1;
+    max-width: 450px;
+}
+
+.subscribe-center input {
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 12px 16px;
+    flex: 1;
+    font-size: 15px;
+}
+
+.subscribe-center button {
+    background: transparent;
+    border: none;
+    color: green;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 12px 20px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.subscribe-center button span {
+    font-size: 18px;
+}
+
+.subscribe-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.subscribe-right a {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.subscribe-right a:nth-child(1) {
+    background: #1da1f2;
+}
+
+.subscribe-right a:nth-child(2) {
+    background: #111;
+}
+
+.subscribe-right a:nth-child(3) {
+    background: #bc2a8d;
+}
+
+@media (max-width: 992px) {
+    .subscribe-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .subscribe-left h2 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .subscribe-middle {
+        max-width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .subscribe-middle P {
+        width: 300px;
+        margin-bottom: 15px;
+    }
+
+    .subscribe-center {
+        max-width: 100%;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .subscribe-center {
+        flex-direction: column;
+        gap: 10px;
+        border-radius: 12px;
+        padding: 10px;
+    }
+
+    .subscribe-center input {
+        width: 100%;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+    }
+
+    .subscribe-center button {
+        width: 100%;
+        justify-content: center;
+        background: green;
+        color: #fff;
+    }
+
+    .subscribe-right {
+        justify-content: center;
+    }
+}

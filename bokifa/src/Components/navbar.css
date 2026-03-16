@@ -1,0 +1,62 @@
+.category-select {
+  max-width: 90px;
+  background: transparent;
+}
+
+.category-select:focus,
+.form-control:focus {
+  box-shadow: none;
+}
+
+.badge {
+  font-size: 0.7rem;
+  padding: 0.35em 0.45em;
+}
+
+.search-bar {
+  background: #f7f7f7;
+  border-radius: 50px;
+  padding: 3px;
+  max-width: 650px;
+  flex: 1;
+}
+
+.search-bar input {
+  background: transparent;
+}
+
+.search-bar input:focus,
+.search-bar select:focus {
+  box-shadow: none;
+}
+
+.category-select select {
+  padding-right: 1.5rem;
+}
+
+.navsearch {
+  width: 30%;
+  height: 50px;
+}
+
+.container1 {
+  width: 95%;
+  margin: 0 auto;
+}
+
+.dropdown-menu {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+@media (max-width: 992px) {
+  .navsearch {
+    width: auto;
+    height: auto;
+    padding: 8px 14px;
+  }
+
+  .search-bar {
+    display: none !important;
+  }
+}

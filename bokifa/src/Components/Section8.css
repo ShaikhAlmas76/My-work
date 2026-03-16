@@ -1,0 +1,106 @@
+.section8-container {
+    width: 95%;
+    margin: auto;
+    padding: 40px 15px;
+    text-align: center;
+}
+
+.section8-title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.section8-slider .slick-slide {
+    text-align: center;
+    padding: 0 8px;
+}
+
+.section8-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.section8-img {
+    width: 130px;
+    height: 130px;
+    margin: 10px auto;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.section8-img:hover {
+    transform: scale(1.05);
+}
+
+.section8-name {
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.section8-slider .slick-prev,
+.section8-slider .slick-next {
+    background: transparent;
+    border: none;
+    z-index: 2;
+}
+
+.section8-slider .slick-prev:before,
+.section8-slider .slick-next:before {
+    font-size: 22px;
+    color: #000;
+}
+
+@media (max-width: 768px) {
+    .section8-title {
+        font-size: 22px;
+    }
+
+    .section8-img {
+        width: 110px;
+        height: 110px;
+    }
+
+    .section8-name {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 576px) {
+    .section8-img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .section8-name {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 400px) {
+    .section8-title {
+        font-size: 20px;
+    }
+
+    .section8-img {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+.navbar-nav .dropdown-menu {
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.navbar-nav .dropdown-item {
+  padding: 8px 15px;
+}
+
+.navbar-nav .dropdown-item:hover {
+  background-color: #f8f9fa;
+}
